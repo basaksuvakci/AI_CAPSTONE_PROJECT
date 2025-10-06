@@ -88,6 +88,18 @@ IBM Deep Learning Capstone Project
 Final model: CNN + Vision Transformer (ViT) hybrid  
 Accuracy: 0.9985
 
+## 🖼️ Project Preview
+
+<p align="center">
+  <img src="preview_1.png" width="45%" />
+  <img src="preview_2.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="preview_3.png" width="45%" />
+  <img src="preview_4.png" width="45%" />
+</p>
+
 
 
 
