@@ -1,0 +1,9 @@
+pycache/
+*.pth
+*.tar
+*.zip
+*.tmp
+.DS_Store
+.env
+venv/
+data/
